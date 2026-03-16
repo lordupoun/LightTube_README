@@ -1,5 +1,5 @@
 # LightTube_README
-Zásady ochrany osobních údajů pro aplikaci LightTube
+Zásady ochrany osobních údajů pro aplikaci LightTube.
 Tyto zásady ochrany osobních údajů popisují, jak je nakládáno s informacemi v aplikaci LightTube.
 
 1. Shromažďování a použití informací:
